@@ -21,3 +21,4 @@
   * The colon also introduces parser extensions.  (This is experimental.) The syntax is [:parser_name blah] for special parsing of blah using the parser extension named parser_name.  Other matching delimiters can be used as well {:parser_name blah} and (:parser_name blah).  The syntax block requires matching delimiters only for the kind of delimiter on the outside of the block.  Comment % and string " characters lose their special meaning in the syntax block.  Thus in (:parser1 blah), in blah the characters %,",[,],{,} lose their special meaning. 
 * \\- can be used to give hyphenated tokens Riemann\\-Hilbert, etc.
 * The vertical slash introduces cases for inductive types and match statements.
+* A lexical rule needs to distinguish between top-down-operator precendance parsing of formulas and other text.
