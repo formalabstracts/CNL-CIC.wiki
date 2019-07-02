@@ -26,5 +26,5 @@ will not be aware of LaTeX semantics (no macro expansion, for example). Here are
 * It would be convenient to modify category codes to provide a simple way to input correctly typeset identifiers into a LaTeX document (such as a prepended prime: `ident).  This should handle spacing, special characters such as underscores and primes, and font selection.
 * Spacing defaults should be modified.
    * Greater space is usually needed after commas in math mode $x, y, z : A$.  Also, a large space is needed after the quantifier comma: there exists $x, x > 0$.   
-   * Adjacent symbols in math mode means no multiplication, but function application: f~x.  The space should disappear if parentheses are used: f(x)
+   * Adjacent symbols in math mode does not mean multiplication, but function application: f~x.  The space should disappear if parentheses are used: f(x)
 * There should be a comprehensive list of semantically aware control sequences that are typeset in special ways. For example, distinctions should be made between [x,y] as commutator, Lie bracket, closed interval, etc.  (Of course, type class resolution and overloading can also be used.)
