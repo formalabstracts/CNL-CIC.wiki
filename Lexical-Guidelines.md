@@ -19,7 +19,7 @@
   * Field accessors. Field access includes notation such as (1+1).to_string.  A field accessor is a single period (not preceded by a symbol) followed (without space) by an atomic or hierarchical identifier.   
   * namespaced identifiers.  An atomic identifier is an alphanumeric sequence that does not begin with a digit.  Except variables (a single alphabetic character followed by digits and _ and') are not counted as an atomic identifier.  A hierarchical identifier is two or more atomic identifiers separated by periods (without spaces).  The sequence following the final period may be a variable or a sequence of digits rather than an atomic identifier.  Namespaces are automatically created for each file and each inductive type.
 * The comma has several uses:
-  * Prose multisubjects (x,y are parallel); prose serial subjects (x,y are integers); prose names (positive integers x,y);  
+  * Prose multisubjects (x,y are parallel); prose serial subjects (x,y are integers); prose names (positive integers x,y); prose clauses (if x, then y).
   * the separator for quantifiers \\lambda x, x > 0.
   * ordered tuples (for all pairs (x,y), x < y) (it is recommended to curry rather than use tuples as function arguments); 
   * set enumerations (X = {0,1,2}); 
