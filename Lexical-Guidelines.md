@@ -18,6 +18,13 @@
   * A part of a symbolic operator such as +. or 1 .. 5;   the context is S. or .S where S is a symbolic character or another period.  That is, it must be adjacent to a symbolic character or period, possibly on both sides.  It might be useful to fix once and for all the list of symbolic characters that can combine with the period in a way to make the recognition of full stops context independent.
   * Field accessors. Field access includes notation such as (1+1).to_string.  A field accessor is a single period (not preceded by a symbol) followed (without space) by an atomic or hierarchical identifier.   
   * namespaced identifiers.  An atomic identifier is an alphanumeric sequence that does not begin with a digit.  Except variables (a single alphabetic character followed by digits and _ and') are not counted as an atomic identifier.  A hierarchical identifier is two or more atomic identifiers separated by periods (without spaces).  The sequence following the final period may be a variable or a sequence of digits rather than an atomic identifier.  Namespaces are automatically created for each file and each inductive type.
+* The comma has several uses:
+  * Prose multisubjects (x,y are parallel); prose serial subjects (x,y are integers); prose names (positive integers x,y);  
+  * the separator for quantifiers \\lambda x, x > 0.
+  * ordered tuples (for all pairs (x,y), x < y) (it is recommended to curry rather than use tuples as function arguments); 
+  * set enumerations (X = {0,1,2}); 
+  * destructuring of structures with only a few fields (let (x,_) := (t : { X // P X}) in Q x).
+  * Note that commas are not used in lambda terms with several bounds variables (\\lambda x y z, x+y+z) and are not used in function declarations and applications (f x y z). 
 * The primary use of the colon is for type annotations.  Use the control sequence \mid (a vertical slash) for set comprehension.  
   * The colon also introduces parser extensions.  (This is experimental.) The syntax is [:parser_name blah] for special parsing of blah using the parser extension named parser_name.  Other matching delimiters can be used as well {:parser_name blah} and (:parser_name blah).  The syntax block requires matching delimiters only for the kind of delimiter on the outside of the block.  Comment % and string " characters lose their special meaning in the syntax block.  Thus in (:parser1 blah), in blah the characters %,",[,],{,} lose their special meaning. 
 * \\- can be used to give hyphenated tokens Riemann\\-Hilbert, etc.
